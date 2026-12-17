@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya-neon.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya-centralizado.jpg" alt="FUJIMIYA" width="100%" />
 </p>
 
 # 🎓 Fujimiya — Projetos Acadêmicos
@@ -64,4 +64,4 @@ Fujimiya/
 
 **Josué Rodrigues dos Santos** — estudante de Desenvolvimento de Software Multiplataforma na Fatec Jaú.
 
-<p align="center"><em>💜 Sonhe. Crie. Evolua. 🩷</em></p>
+<p align="center"><em>💜 🩷</em></p>
