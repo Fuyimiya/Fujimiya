@@ -1,4 +1,4 @@
-<<a href="https://ibb.co/KxKZqNSn">
+<p align="center"><img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" /></p> <h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1> <p align="center"><strong>Sonhe. Crie. Evolua.</strong><br /><em>夢みて、創って、進化する。</em></p> <p align="center"><img src="https://img.shields.io/badge/FUJIMIYA-111111?style=for-the-badge" alt="FUJIMIYA" /> <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-542A78?style=for-the-badge" alt="Sonhe. Crie. Evolua." /></p> <p align="center"><strong>📚 Fujimiya — repositório acadêmico</strong></p> <hr /> <a href="https://ibb.co/KxKZqNSn">
   <img src="https://i.ibb.co/LdNwtQHK/Otonari-no-Tenshi-sama.png" alt="Otonari-no-Tenshi-sama" border="0">
 </a><div align="center">👋 Olá, eu sou Josué
 
@@ -257,3 +257,4 @@ Josué (Fujimiya)
 
 * 📍 **Localização:** Jaú - SP
 
+<p align="center"><em>🖤💜 <strong>FUJIMIYA</strong> — Sonhe. Crie. Evolua. 💜🖤</em></p>
