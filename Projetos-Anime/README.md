@@ -1,26 +1,15 @@
 # 🎌 Projetos Anime
 
-Projetos inspirados em animes, mangás e cultura japonesa.
+Obras e arquivos de anime e mangá do Josué.
 
 ---
 
-## 📂 Projetos
+## 📂 Arquivos
 
-- 🌸 Site_MangaLicious
-- 🎴 Anime App
-- 🎥 Blog Anime
-- 🖤 Perfil Aesthetic
-- 🌙 Página Otaku
-
----
-
-# 📺 Animes favoritos
-
-- Otonari no Tenshi-sama
-- Steins;Gate
-- Attack on Titan
-- Re:Zero
-- Death Note
+- ⚔️ `A última lâmina sombras do sangue.docx` — obra do Josué
+- 📖 `Ultima_Lamina_Temporada_2_HQ.docx` — Temporada 2 em HQ
+- 🌸 `a_ultima_lamina_do_amor_kadokawa_world_manga.zip` — A Última Lâmina do Amor
+- 🤖 `Chat boot Stella_33336.pdf`
 
 ---
 
