@@ -55,13 +55,17 @@ Atualmente desenvolvo projetos acadêmicos utilizando Java, Android e .NET MAUI,
 
 ```text
 Fujimiya/
-├── 1º semestre/
-├── 2º semestre/
+├── Banco de Dados/
+├── Desenvolvimento Web/
+├── Laboratório de Desenvolvimento/
+├── Programação para Dispositivos Móveis/
+├── Projetos Anime/
+├── Técnicas de Programação/
 └── README.md
 ```
 
 ## 👤 Autor
 
-**Josué Rodrigues dos Santos** — estudante de Desenvolvimento de Software Multiplataforma na Fatec Jaú.
+**Josué Rodrigues dos Santos** — formado, Tecnólogo em Sistemas para Internet pela Fatec Jaú.
 
 <p align="center"><em>💜 🩷</em></p>
