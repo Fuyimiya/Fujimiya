@@ -14,9 +14,9 @@ Repositório acadêmico com projetos e estudos desenvolvidos durante a formaçã
 
 👋 Olá, eu sou Josué
 
-🎓 Estudante da Fatec Jaú
+🎓 Formado — Tecnólogo em Sistemas para Internet pela Fatec Jaú
 
-💻 Desenvolvedor em formação
+💻 Desenvolvedor
 
 ☕ Java • Android • Banco de Dados • Desenvolvimento Mobile
 
@@ -30,7 +30,7 @@ Repositório acadêmico com projetos e estudos desenvolvidos durante a formaçã
 
 ## 🚀 Sobre Mim
 
-Sou estudante da Fatec Jaú, focado em desenvolvimento de software, aplicações mobile e banco de dados.
+Sou formado, Tecnólogo em Sistemas para Internet pela Fatec Jaú, focado em desenvolvimento de software, aplicações mobile e banco de dados.
 
 Atualmente desenvolvo projetos acadêmicos utilizando Java, Android e .NET MAUI, além de produzir conteúdo relacionado ao universo dos animes e mangás.
 
