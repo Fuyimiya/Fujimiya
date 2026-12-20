@@ -6,7 +6,7 @@
 
 # ✨ Fuyimiya ✨
 
-🎌 Estudante da Fatec Jaú • Anime Lover • Mangás • Japão 🎌
+🎌 Tecnólogo em Sistemas para Internet, formado pela Fatec Jaú • Anime Lover • Mangás • Japão 🎌
 
 </div>
 
@@ -14,8 +14,8 @@
 
 # 🌸 Olá, eu sou Josué 👋
 
-🎓 Estudante da Fatec Jaú  
-💻 Desenvolvedor em formação  
+🎓 Tecnólogo em Sistemas para Internet, formado pela Fatec Jaú  
+💻 Desenvolvedor  
 🖤 Apaixonado por animes e mangás  
 🌙 Perfil aesthetic dark  
 🎧 K-pop • Japão • Cultura oriental  
