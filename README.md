@@ -7,7 +7,7 @@
 Repositório acadêmico com projetos e estudos desenvolvidos durante a formação na **Fatec Jaú**.
 
 <p align="center">
-  <img src="https://i.ibb.co/LdNwtQHK/Otonari-no-Tenshi-sama.png" alt="Otonari no Tenshi-sama" width="220" />
+  <img src="https://i.ibb.co/LdNwtQHK/Otonari-no-Tenshi-sama.png" alt="Otonari no Tenshi-sama" width="600" />
 </p>
 
 <div align="center">
